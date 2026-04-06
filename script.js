@@ -64,7 +64,7 @@ window.addEventListener("load", () => {
        CAR ANIMATION
     ========================= */
 
-    gsap.set(car, { x: -10 });
+    gsap.set(car, { x: 0 });
 
     gsap.to(car, {
       x: endX + 1650,
@@ -105,7 +105,7 @@ window.addEventListener("load", () => {
         trigger: ".section",
         scroller: scrollContainer,
         start: "top+=200 top",
-        end: "top+=290 top",
+        end: "top+=275 top",
         scrub: true
       }
     });
@@ -116,7 +116,7 @@ window.addEventListener("load", () => {
         trigger: ".section",
         scroller: scrollContainer,
         start: "top+=323 top",
-        end: "top+=390 top",
+        end: "top+=375 top",
         scrub: true
       }
     });
@@ -127,7 +127,7 @@ window.addEventListener("load", () => {
         trigger: ".section",
         scroller: scrollContainer,
         start: "top+=423 top",
-        end: "top+=490 top",
+        end: "top+=475 top",
         scrub: true
       }
     });
@@ -138,7 +138,7 @@ window.addEventListener("load", () => {
         trigger: ".section",
         scroller: scrollContainer,
         start: "top+=523 top",
-        end: "top+=590 top",
+        end: "top+=575 top",
         scrub: true
       }
     });
